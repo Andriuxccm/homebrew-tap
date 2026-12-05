@@ -1,6 +1,6 @@
 cask "argon" do
-  version "2.41"
-  sha256 "71097f9581ee2d35ea4546b2282cae7e73cacc1c1da617dd3adf6732a936ced1"
+  version "2.42"
+  sha256 "a817b00c784466d0bb5276273d58f2661e593b54afc0ef5ca52a3c6faf66dab2"
 
   url "https://argonmac.com/releases/Argon-#{version}.dmg"
   name "Argon"
